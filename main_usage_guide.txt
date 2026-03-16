@@ -1,0 +1,31 @@
+a23_ai_demo 使用说明（更新版）
+
+一、主线能力
+1. 根据模板自动生成 profile
+2. 扫描 input-dir 中的 Excel / Word / TXT / MD 文档
+3. 优先走内部结构化抽取（表格投影 / 城市经济专用抽取）
+4. 不足时再回落到 RAG 片段或全文 + LLM 抽取
+5. 自动填充 Excel / Word 模板
+6. 输出 result.json / result.xlsx(or docx) / report_bundle.json
+
+二、最常用命令
+1）模板 + 输入目录
+python main.py --template data/template/2025年中国城市经济百强全景报告-模板.xlsx --input-dir data/in --output-dir output/run_01
+
+2）模板 + RAG JSON
+python main.py --template data/template/2025年中国城市经济百强全景报告-模板.xlsx --input-dir data/in --rag-json data/rag_input/2025年中国城市经济百强全景报告.range.json --output-dir output/run_02
+
+3）优先使用 RAG 结构化结果
+python main.py --template data/template/2025年中国城市经济百强全景报告-模板.xlsx --rag-json data/rag_input/xxx.json --prefer-rag-structured --output-dir output/run_03
+
+三、输出说明
+- result.json：最终抽取结果
+- result.xlsx / result.docx：回填后的模板文件
+- report_bundle.json：运行摘要、耗时、调试信息、检索信息
+
+四、当前主线策略
+- 表格任务优先走结构化抽取
+- Excel 行记录直接投影到模板字段
+- Word 表格行也会被转成 records
+- 城市经济百强类文本会优先走精细记录级抽取
+- 单文件扫描目标：40 秒以内

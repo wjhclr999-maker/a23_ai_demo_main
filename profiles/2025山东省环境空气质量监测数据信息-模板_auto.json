@@ -1,0 +1,60 @@
+{
+  "report_name": "2025山东省环境空气质量监测数据信息-模板",
+  "template_path": "data/template/2025山东省环境空气质量监测数据信息-模板.docx",
+  "instruction": "请从文档中提取所有记录，并按表格字段输出为 records 数组。重点字段包括：城市、区、站点名称、空气质量指数、PM10监测值、PM2.5监测值、首要污染物、污染类型。要求：尽可能覆盖文中所有城市/条目，每条记录都应包含一座城市及其对应指标；不要只提取部分样本，不要返回空记录。",
+  "task_mode": "table_records",
+  "template_mode": "word_table",
+  "fields": [
+    {
+      "name": "城市",
+      "type": "text",
+      "output_format": "plain",
+      "required": true
+    },
+    {
+      "name": "区",
+      "type": "text",
+      "output_format": "plain",
+      "required": true
+    },
+    {
+      "name": "站点名称",
+      "type": "text",
+      "output_format": "plain",
+      "required": true
+    },
+    {
+      "name": "空气质量指数",
+      "type": "text",
+      "output_format": "plain",
+      "required": true
+    },
+    {
+      "name": "PM10监测值",
+      "type": "text",
+      "output_format": "plain",
+      "required": false
+    },
+    {
+      "name": "PM2.5监测值",
+      "type": "text",
+      "output_format": "plain",
+      "required": false
+    },
+    {
+      "name": "首要污染物",
+      "type": "text",
+      "output_format": "plain",
+      "required": false
+    },
+    {
+      "name": "污染类型",
+      "type": "text",
+      "output_format": "plain",
+      "required": false
+    }
+  ],
+  "table_index": 0,
+  "header_row": 0,
+  "start_row": 1
+}

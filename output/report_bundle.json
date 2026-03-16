@@ -1,0 +1,3191 @@
+{
+  "meta": {
+    "report_type": "integrated_output_bundle",
+    "profile_path": "profiles/2025年中国城市经济百强全景报告-模板_auto.json",
+    "profile_name": "2025年中国城市经济百强全景报告-模板",
+    "template_path": "data/template/2025年中国城市经济百强全景报告-模板.xlsx",
+    "task_mode": "table_records",
+    "template_mode": "excel_table",
+    "input_char_count": 11239,
+    "generated_outputs": {
+      "result_json": "output/result.json",
+      "result_xlsx": "output/result.xlsx",
+      "result_docx": ""
+    }
+  },
+  "run_summary": {
+    "report_name": "2025年中国城市经济百强全景报告-模板",
+    "profile_path": "2025年中国城市经济百强全景报告-模板",
+    "input_char_count": 11239,
+    "missing_required_fields": [],
+    "retried_fields": [],
+    "total_seconds": 0.138,
+    "within_limit_seconds": true,
+    "model_inference_seconds": 0
+  },
+  "runtime_metrics": {
+    "generate_profile_seconds": 0.003,
+    "read_documents_seconds": 0.017,
+    "parsed_document_count": 1,
+    "parsed_warning_count": 0,
+    "load_rag_json_seconds": 0.0,
+    "internal_structured_extract_seconds": 0.005,
+    "model_inference_total_seconds": 0.0,
+    "rule_processing_seconds": 0.0,
+    "write_json_seconds": 0.0,
+    "write_template_seconds": 0.11,
+    "total_seconds": 0.138,
+    "within_limit_seconds": true,
+    "limit_seconds": 40
+  },
+  "debug_result": {
+    "task_mode": "table_records",
+    "row_count": 95,
+    "rows": [
+      {
+        "_row_index": 0,
+        "城市名": {
+          "raw": "上海",
+          "normalized": "上海",
+          "final": "上海",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "56708.71",
+          "normalized": "56708.71",
+          "final": "56708.71",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "2487.45",
+          "normalized": "2487.45",
+          "final": "2487.45",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "228020",
+          "normalized": "228020",
+          "final": "228020",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "8500.91",
+          "normalized": "8500.91",
+          "final": "8500.91",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 1,
+        "城市名": {
+          "raw": "深圳",
+          "normalized": "深圳",
+          "final": "深圳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "38731.80",
+          "normalized": "38731.80",
+          "final": "38731.80",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1779.05",
+          "normalized": "1779.05",
+          "final": "1779.05",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "217710",
+          "normalized": "217710",
+          "final": "217710",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "4163.80",
+          "normalized": "4163.80",
+          "final": "4163.80",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 2,
+        "城市名": {
+          "raw": "苏州",
+          "normalized": "苏州",
+          "final": "苏州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "27695.10",
+          "normalized": "27695.10",
+          "final": "27695.10",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1295.80",
+          "normalized": "1295.80",
+          "final": "1295.80",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "213860",
+          "normalized": "213860",
+          "final": "213860",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "2490.23",
+          "normalized": "2490.23",
+          "final": "2490.23",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 3,
+        "城市名": {
+          "raw": "成都",
+          "normalized": "成都",
+          "final": "成都",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "24763.61",
+          "normalized": "24763.61",
+          "final": "24763.61",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "2140.5",
+          "normalized": "2140.5",
+          "final": "2140.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "115710",
+          "normalized": "115710",
+          "final": "115710",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "2000.7",
+          "normalized": "2000.7",
+          "final": "2000.7",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 4,
+        "城市名": {
+          "raw": "杭州",
+          "normalized": "杭州",
+          "final": "杭州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "23010.90",
+          "normalized": "23010.90",
+          "final": "23010.90",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1252.3",
+          "normalized": "1252.3",
+          "final": "1252.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "184080",
+          "normalized": "184080",
+          "final": "184080",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "2693.2",
+          "normalized": "2693.2",
+          "final": "2693.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 5,
+        "城市名": {
+          "raw": "武汉",
+          "normalized": "武汉",
+          "final": "武汉",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "22147.35",
+          "normalized": "22147.35",
+          "final": "22147.35",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1377.2",
+          "normalized": "1377.2",
+          "final": "1377.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "160830",
+          "normalized": "160830",
+          "final": "160830",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1635.4",
+          "normalized": "1635.4",
+          "final": "1635.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 6,
+        "城市名": {
+          "raw": "南京",
+          "normalized": "南京",
+          "final": "南京",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "19428.78",
+          "normalized": "19428.78",
+          "final": "19428.78",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "950.6",
+          "normalized": "950.6",
+          "final": "950.6",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "204510",
+          "normalized": "204510",
+          "final": "204510",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1620.9",
+          "normalized": "1620.9",
+          "final": "1620.9",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 7,
+        "城市名": {
+          "raw": "宁波",
+          "normalized": "宁波",
+          "final": "宁波",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "18715.68",
+          "normalized": "18715.68",
+          "final": "18715.68",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "980.4",
+          "normalized": "980.4",
+          "final": "980.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "190970",
+          "normalized": "190970",
+          "final": "190970",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1795.3",
+          "normalized": "1795.3",
+          "final": "1795.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 8,
+        "城市名": {
+          "raw": "天津",
+          "normalized": "天津",
+          "final": "天津",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "18539.82",
+          "normalized": "18539.82",
+          "final": "18539.82",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1364.5",
+          "normalized": "1364.5",
+          "final": "1364.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "135920",
+          "normalized": "135920",
+          "final": "135920",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "2221.7",
+          "normalized": "2221.7",
+          "final": "2221.7",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 9,
+        "城市名": {
+          "raw": "青岛",
+          "normalized": "青岛",
+          "final": "青岛",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "17603.50",
+          "normalized": "17603.50",
+          "final": "17603.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1032.80",
+          "normalized": "1032.80",
+          "final": "1032.80",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "170440",
+          "normalized": "170440",
+          "final": "170440",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1425.60",
+          "normalized": "1425.60",
+          "final": "1425.60",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 10,
+        "城市名": {
+          "raw": "无锡",
+          "normalized": "无锡",
+          "final": "无锡",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "16832.40",
+          "normalized": "16832.40",
+          "final": "16832.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "750.20",
+          "normalized": "750.20",
+          "final": "750.20",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "224370",
+          "normalized": "224370",
+          "final": "224370",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1225.39",
+          "normalized": "1225.39",
+          "final": "1225.39",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 11,
+        "城市名": {
+          "raw": "长沙",
+          "normalized": "长沙",
+          "final": "长沙",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "15512.30",
+          "normalized": "15512.30",
+          "final": "15512.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1052.60",
+          "normalized": "1052.60",
+          "final": "1052.60",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "147370",
+          "normalized": "147370",
+          "final": "147370",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1210.50",
+          "normalized": "1210.50",
+          "final": "1210.50",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 12,
+        "城市名": {
+          "raw": "郑州",
+          "normalized": "郑州",
+          "final": "郑州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "15235.80",
+          "normalized": "15235.80",
+          "final": "15235.80",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1305.40",
+          "normalized": "1305.40",
+          "final": "1305.40",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "116710",
+          "normalized": "116710",
+          "final": "116710",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1205.30",
+          "normalized": "1205.30",
+          "final": "1205.30",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 13,
+        "城市名": {
+          "raw": "福州",
+          "normalized": "福州",
+          "final": "福州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "14823.60",
+          "normalized": "14823.60",
+          "final": "14823.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "852.30",
+          "normalized": "852.30",
+          "final": "852.30",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "173920",
+          "normalized": "173920",
+          "final": "173920",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1025.40",
+          "normalized": "1025.40",
+          "final": "1025.40",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 14,
+        "城市名": {
+          "raw": "济南",
+          "normalized": "济南",
+          "final": "济南",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "14532.70",
+          "normalized": "14532.70",
+          "final": "14532.70",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "942.50",
+          "normalized": "942.50",
+          "final": "942.50",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "154190",
+          "normalized": "154190",
+          "final": "154190",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1105.20",
+          "normalized": "1105.20",
+          "final": "1105.20",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 15,
+        "城市名": {
+          "raw": "合肥",
+          "normalized": "合肥",
+          "final": "合肥",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "14415.90",
+          "normalized": "14415.90",
+          "final": "14415.90",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "985.60",
+          "normalized": "985.60",
+          "final": "985.60",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "146260",
+          "normalized": "146260",
+          "final": "146260",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "1015.80",
+          "normalized": "1015.80",
+          "final": "1015.80",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 16,
+        "城市名": {
+          "raw": "西安",
+          "normalized": "西安",
+          "final": "西安",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "14328.50",
+          "normalized": "14328.50",
+          "final": "14328.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1312.40",
+          "normalized": "1312.40",
+          "final": "1312.40",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "109180",
+          "normalized": "109180",
+          "final": "109180",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "955.60",
+          "normalized": "955.60",
+          "final": "955.60",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 17,
+        "城市名": {
+          "raw": "泉州",
+          "normalized": "泉州",
+          "final": "泉州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "13542.80",
+          "normalized": "13542.80",
+          "final": "13542.80",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "895.30",
+          "normalized": "895.30",
+          "final": "895.30",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "151260",
+          "normalized": "151260",
+          "final": "151260",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "865.40",
+          "normalized": "865.40",
+          "final": "865.40",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 18,
+        "城市名": {
+          "raw": "南通",
+          "normalized": "南通",
+          "final": "南通",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "13215.60",
+          "normalized": "13215.60",
+          "final": "13215.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "775.40",
+          "normalized": "775.40",
+          "final": "775.40",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "170430",
+          "normalized": "170430",
+          "final": "170430",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "730.00",
+          "normalized": "730.00",
+          "final": "730.00",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 19,
+        "城市名": {
+          "raw": "常州",
+          "normalized": "常州",
+          "final": "常州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "12835.40",
+          "normalized": "12835.40",
+          "final": "12835.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "542.30",
+          "normalized": "542.30",
+          "final": "542.30",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "236680",
+          "normalized": "236680",
+          "final": "236680",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "715.50",
+          "normalized": "715.50",
+          "final": "715.50",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 20,
+        "城市名": {
+          "raw": "佛山",
+          "normalized": "佛山",
+          "final": "佛山",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "12725.30",
+          "normalized": "12725.30",
+          "final": "12725.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "962.50",
+          "normalized": "962.50",
+          "final": "962.50",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "132210",
+          "normalized": "132210",
+          "final": "132210",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "815.60",
+          "normalized": "815.60",
+          "final": "815.60",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 21,
+        "城市名": {
+          "raw": "东莞",
+          "normalized": "东莞",
+          "final": "东莞",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "12538.70",
+          "normalized": "12538.70",
+          "final": "12538.70",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1053.20",
+          "normalized": "1053.20",
+          "final": "1053.20",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "119050",
+          "normalized": "119050",
+          "final": "119050",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "860.30",
+          "normalized": "860.30",
+          "final": "860.30",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 22,
+        "城市名": {
+          "raw": "烟台",
+          "normalized": "烟台",
+          "final": "烟台",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "12045.60",
+          "normalized": "12045.60",
+          "final": "12045.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "712.40",
+          "normalized": "712.40",
+          "final": "712.40",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "169080",
+          "normalized": "169080",
+          "final": "169080",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "810.20",
+          "normalized": "810.20",
+          "final": "810.20",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 23,
+        "城市名": {
+          "raw": "唐山",
+          "normalized": "唐山",
+          "final": "唐山",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "11532.40",
+          "normalized": "11532.40",
+          "final": "11532.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "772.60",
+          "normalized": "772.60",
+          "final": "772.60",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "149270",
+          "normalized": "149270",
+          "final": "149270",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "715.30",
+          "normalized": "715.30",
+          "final": "715.30",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 24,
+        "城市名": {
+          "raw": "徐州",
+          "normalized": "徐州",
+          "final": "徐州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "10523.80",
+          "normalized": "10523.80",
+          "final": "10523.80",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "905.30",
+          "normalized": "905.30",
+          "final": "905.30",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "116240",
+          "normalized": "116240",
+          "final": "116240",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "575.33",
+          "normalized": "575.33",
+          "final": "575.33",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 25,
+        "城市名": {
+          "raw": "大连",
+          "normalized": "大连",
+          "final": "大连",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "10215.60",
+          "normalized": "10215.60",
+          "final": "10215.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "753.40",
+          "normalized": "753.40",
+          "final": "753.40",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "135590",
+          "normalized": "135590",
+          "final": "135590",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "760.50",
+          "normalized": "760.50",
+          "final": "760.50",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 26,
+        "城市名": {
+          "raw": "温州",
+          "normalized": "温州",
+          "final": "温州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "10132.50",
+          "normalized": "10132.50",
+          "final": "10132.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "982.60",
+          "normalized": "982.60",
+          "final": "982.60",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "103120",
+          "normalized": "103120",
+          "final": "103120",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "715.40",
+          "normalized": "715.40",
+          "final": "715.40",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 27,
+        "城市名": {
+          "raw": "沈阳",
+          "normalized": "沈阳",
+          "final": "沈阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "9845.20",
+          "normalized": "9845.20",
+          "final": "9845.20",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "912.5",
+          "normalized": "912.5",
+          "final": "912.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "107890",
+          "normalized": "107890",
+          "final": "107890",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "615.3",
+          "normalized": "615.3",
+          "final": "615.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 28,
+        "城市名": {
+          "raw": "厦门",
+          "normalized": "厦门",
+          "final": "厦门",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "9532.60",
+          "normalized": "9532.60",
+          "final": "9532.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "532.4",
+          "normalized": "532.4",
+          "final": "532.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "179050",
+          "normalized": "179050",
+          "final": "179050",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "835.2",
+          "normalized": "835.2",
+          "final": "835.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 29,
+        "城市名": {
+          "raw": "昆明",
+          "normalized": "昆明",
+          "final": "昆明",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "9215.40",
+          "normalized": "9215.40",
+          "final": "9215.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "865.3",
+          "normalized": "865.3",
+          "final": "865.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "106500",
+          "normalized": "106500",
+          "final": "106500",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "625.4",
+          "normalized": "625.4",
+          "final": "625.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 30,
+        "城市名": {
+          "raw": "扬州",
+          "normalized": "扬州",
+          "final": "扬州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "9032.50",
+          "normalized": "9032.50",
+          "final": "9032.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "456.2",
+          "normalized": "456.2",
+          "final": "456.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "197990",
+          "normalized": "197990",
+          "final": "197990",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "565.3",
+          "normalized": "565.3",
+          "final": "565.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 31,
+        "城市名": {
+          "raw": "绍兴",
+          "normalized": "绍兴",
+          "final": "绍兴",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8925.30",
+          "normalized": "8925.30",
+          "final": "8925.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "538.5",
+          "normalized": "538.5",
+          "final": "538.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "165740",
+          "normalized": "165740",
+          "final": "165740",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "675.2",
+          "normalized": "675.2",
+          "final": "675.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 32,
+        "城市名": {
+          "raw": "盐城",
+          "normalized": "盐城",
+          "final": "盐城",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8815.60",
+          "normalized": "8815.60",
+          "final": "8815.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "672.3",
+          "normalized": "672.3",
+          "final": "672.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "131130",
+          "normalized": "131130",
+          "final": "131130",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "565.4",
+          "normalized": "565.4",
+          "final": "565.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 33,
+        "城市名": {
+          "raw": "嘉兴",
+          "normalized": "嘉兴",
+          "final": "嘉兴",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8732.40",
+          "normalized": "8732.40",
+          "final": "8732.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "552.6",
+          "normalized": "552.6",
+          "final": "552.6",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "158020",
+          "normalized": "158020",
+          "final": "158020",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "625.3",
+          "normalized": "625.3",
+          "final": "625.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 34,
+        "城市名": {
+          "raw": "泰州",
+          "normalized": "泰州",
+          "final": "泰州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8545.20",
+          "normalized": "8545.20",
+          "final": "8545.20",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "452.3",
+          "normalized": "452.3",
+          "final": "452.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "188930",
+          "normalized": "188930",
+          "final": "188930",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "515.4",
+          "normalized": "515.4",
+          "final": "515.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 35,
+        "城市名": {
+          "raw": "洛阳",
+          "normalized": "洛阳",
+          "final": "洛阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8325.60",
+          "normalized": "8325.60",
+          "final": "8325.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "708.5",
+          "normalized": "708.5",
+          "final": "708.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "117510",
+          "normalized": "117510",
+          "final": "117510",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "465.3",
+          "normalized": "465.3",
+          "final": "465.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 36,
+        "城市名": {
+          "raw": "榆林",
+          "normalized": "榆林",
+          "final": "榆林",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8235.60",
+          "normalized": "8235.60",
+          "final": "8235.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "361.2",
+          "normalized": "361.2",
+          "final": "361.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "228000",
+          "normalized": "228000",
+          "final": "228000",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "915.4",
+          "normalized": "915.4",
+          "final": "915.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 37,
+        "城市名": {
+          "raw": "宜昌",
+          "normalized": "宜昌",
+          "final": "宜昌",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "8052.30",
+          "normalized": "8052.30",
+          "final": "8052.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "402.5",
+          "normalized": "402.5",
+          "final": "402.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "200050",
+          "normalized": "200050",
+          "final": "200050",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "425.3",
+          "normalized": "425.3",
+          "final": "425.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 38,
+        "城市名": {
+          "raw": "惠州",
+          "normalized": "惠州",
+          "final": "惠州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7935.40",
+          "normalized": "7935.40",
+          "final": "7935.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "608.2",
+          "normalized": "608.2",
+          "final": "608.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "130470",
+          "normalized": "130470",
+          "final": "130470",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "515.3",
+          "normalized": "515.3",
+          "final": "515.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 39,
+        "城市名": {
+          "raw": "珠海",
+          "normalized": "珠海",
+          "final": "珠海",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7832.50",
+          "normalized": "7832.50",
+          "final": "7832.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "248.3",
+          "normalized": "248.3",
+          "final": "248.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "315440",
+          "normalized": "315440",
+          "final": "315440",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "565.2",
+          "normalized": "565.2",
+          "final": "565.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 40,
+        "城市名": {
+          "raw": "临沂",
+          "normalized": "临沂",
+          "final": "临沂",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7725.40",
+          "normalized": "7725.40",
+          "final": "7725.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "1105.6",
+          "normalized": "1105.6",
+          "final": "1105.6",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "69870",
+          "normalized": "69870",
+          "final": "69870",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "415.3",
+          "normalized": "415.3",
+          "final": "415.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 41,
+        "城市名": {
+          "raw": "保定",
+          "normalized": "保定",
+          "final": "保定",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7632.50",
+          "normalized": "7632.50",
+          "final": "7632.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "925.3",
+          "normalized": "925.3",
+          "final": "925.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "82480",
+          "normalized": "82480",
+          "final": "82480",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "395.4",
+          "normalized": "395.4",
+          "final": "395.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 42,
+        "城市名": {
+          "raw": "潍坊",
+          "normalized": "潍坊",
+          "final": "潍坊",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7545.30",
+          "normalized": "7545.30",
+          "final": "7545.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "942.6",
+          "normalized": "942.6",
+          "final": "942.6",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "80050",
+          "normalized": "80050",
+          "final": "80050",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "465.2",
+          "normalized": "465.2",
+          "final": "465.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 43,
+        "城市名": {
+          "raw": "鄂尔多斯",
+          "normalized": "鄂尔多斯",
+          "final": "鄂尔多斯",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7425.30",
+          "normalized": "7425.30",
+          "final": "7425.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "220.5",
+          "normalized": "220.5",
+          "final": "220.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "336750",
+          "normalized": "336750",
+          "final": "336750",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "825.6",
+          "normalized": "825.6",
+          "final": "825.6",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 44,
+        "城市名": {
+          "raw": "济宁",
+          "normalized": "济宁",
+          "final": "济宁",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7352.40",
+          "normalized": "7352.40",
+          "final": "7352.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "835.2",
+          "normalized": "835.2",
+          "final": "835.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "88030",
+          "normalized": "88030",
+          "final": "88030",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "415.3",
+          "normalized": "415.3",
+          "final": "415.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 45,
+        "城市名": {
+          "raw": "淄博",
+          "normalized": "淄博",
+          "final": "淄博",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7235.60",
+          "normalized": "7235.60",
+          "final": "7235.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "472.3",
+          "normalized": "472.3",
+          "final": "472.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "153200",
+          "normalized": "153200",
+          "final": "153200",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "395.2",
+          "normalized": "395.2",
+          "final": "395.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 46,
+        "城市名": {
+          "raw": "呼和浩特",
+          "normalized": "呼和浩特",
+          "final": "呼和浩特",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7125.30",
+          "normalized": "7125.30",
+          "final": "7125.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "318.5",
+          "normalized": "318.5",
+          "final": "318.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "223710",
+          "normalized": "223710",
+          "final": "223710",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "365.4",
+          "normalized": "365.4",
+          "final": "365.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 47,
+        "城市名": {
+          "raw": "太原",
+          "normalized": "太原",
+          "final": "太原",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "7032.50",
+          "normalized": "7032.50",
+          "final": "7032.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "542.3",
+          "normalized": "542.3",
+          "final": "542.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "129680",
+          "normalized": "129680",
+          "final": "129680",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "395.3",
+          "normalized": "395.3",
+          "final": "395.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 48,
+        "城市名": {
+          "raw": "南阳",
+          "normalized": "南阳",
+          "final": "南阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6935.20",
+          "normalized": "6935.20",
+          "final": "6935.20",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "965.4",
+          "normalized": "965.4",
+          "final": "965.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "71840",
+          "normalized": "71840",
+          "final": "71840",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "315.6",
+          "normalized": "315.6",
+          "final": "315.6",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 49,
+        "城市名": {
+          "raw": "赣州",
+          "normalized": "赣州",
+          "final": "赣州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6825.40",
+          "normalized": "6825.40",
+          "final": "6825.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "905.3",
+          "normalized": "905.3",
+          "final": "905.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "75390",
+          "normalized": "75390",
+          "final": "75390",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "335.2",
+          "normalized": "335.2",
+          "final": "335.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 50,
+        "城市名": {
+          "raw": "绵阳",
+          "normalized": "绵阳",
+          "final": "绵阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6732.60",
+          "normalized": "6732.60",
+          "final": "6732.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "492.5",
+          "normalized": "492.5",
+          "final": "492.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "136700",
+          "normalized": "136700",
+          "final": "136700",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "315.3",
+          "normalized": "315.3",
+          "final": "315.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 51,
+        "城市名": {
+          "raw": "滁州",
+          "normalized": "滁州",
+          "final": "滁州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6645.30",
+          "normalized": "6645.30",
+          "final": "6645.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "405.2",
+          "normalized": "405.2",
+          "final": "405.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "164000",
+          "normalized": "164000",
+          "final": "164000",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "315.4",
+          "normalized": "315.4",
+          "final": "315.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 52,
+        "城市名": {
+          "raw": "邯郸",
+          "normalized": "邯郸",
+          "final": "邯郸",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6532.40",
+          "normalized": "6532.40",
+          "final": "6532.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "952.3",
+          "normalized": "952.3",
+          "final": "952.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "68590",
+          "normalized": "68590",
+          "final": "68590",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "315.2",
+          "normalized": "315.2",
+          "final": "315.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 53,
+        "城市名": {
+          "raw": "遵义",
+          "normalized": "遵义",
+          "final": "遵义",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6425.50",
+          "normalized": "6425.50",
+          "final": "6425.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "662.4",
+          "normalized": "662.4",
+          "final": "662.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "97000",
+          "normalized": "97000",
+          "final": "97000",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "295.3",
+          "normalized": "295.3",
+          "final": "295.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 54,
+        "城市名": {
+          "raw": "江门",
+          "normalized": "江门",
+          "final": "江门",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6332.60",
+          "normalized": "6332.60",
+          "final": "6332.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "485.3",
+          "normalized": "485.3",
+          "final": "485.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "130490",
+          "normalized": "130490",
+          "final": "130490",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "295.2",
+          "normalized": "295.2",
+          "final": "295.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 55,
+        "城市名": {
+          "raw": "襄阳",
+          "normalized": "襄阳",
+          "final": "襄阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6113.85",
+          "normalized": "6113.85",
+          "final": "6113.85",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "525.3",
+          "normalized": "525.3",
+          "final": "525.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "116390",
+          "normalized": "116390",
+          "final": "116390",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "285.4",
+          "normalized": "285.4",
+          "final": "285.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 56,
+        "城市名": {
+          "raw": "常德",
+          "normalized": "常德",
+          "final": "常德",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "6025.40",
+          "normalized": "6025.40",
+          "final": "6025.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "522.3",
+          "normalized": "522.3",
+          "final": "522.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "115360",
+          "normalized": "115360",
+          "final": "115360",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "275.3",
+          "normalized": "275.3",
+          "final": "275.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 57,
+        "城市名": {
+          "raw": "宜宾",
+          "normalized": "宜宾",
+          "final": "宜宾",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5932.50",
+          "normalized": "5932.50",
+          "final": "5932.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "462.4",
+          "normalized": "462.4",
+          "final": "462.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "128300",
+          "normalized": "128300",
+          "final": "128300",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "295.4",
+          "normalized": "295.4",
+          "final": "295.4",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 58,
+        "城市名": {
+          "raw": "廊坊",
+          "normalized": "廊坊",
+          "final": "廊坊",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5925.60",
+          "normalized": "5925.60",
+          "final": "5925.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "552.4",
+          "normalized": "552.4",
+          "final": "552.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "107270",
+          "normalized": "107270",
+          "final": "107270",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "310.5",
+          "normalized": "310.5",
+          "final": "310.5",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 59,
+        "城市名": {
+          "raw": "株洲",
+          "normalized": "株洲",
+          "final": "株洲",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5832.40",
+          "normalized": "5832.40",
+          "final": "5832.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "392.5",
+          "normalized": "392.5",
+          "final": "392.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "148590",
+          "normalized": "148590",
+          "final": "148590",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "265.3",
+          "normalized": "265.3",
+          "final": "265.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 60,
+        "城市名": {
+          "raw": "新乡",
+          "normalized": "新乡",
+          "final": "新乡",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5725.30",
+          "normalized": "5725.30",
+          "final": "5725.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "622.4",
+          "normalized": "622.4",
+          "final": "622.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "91980",
+          "normalized": "91980",
+          "final": "91980",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "255.2",
+          "normalized": "255.2",
+          "final": "255.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 61,
+        "城市名": {
+          "raw": "周口",
+          "normalized": "周口",
+          "final": "周口",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5632.50",
+          "normalized": "5632.50",
+          "final": "5632.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "905.3",
+          "normalized": "905.3",
+          "final": "905.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "62210",
+          "normalized": "62210",
+          "final": "62210",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "215.3",
+          "normalized": "215.3",
+          "final": "215.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 62,
+        "城市名": {
+          "raw": "芜湖",
+          "normalized": "芜湖",
+          "final": "芜湖",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5532.40",
+          "normalized": "5532.40",
+          "final": "5532.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "372.5",
+          "normalized": "372.5",
+          "final": "372.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "148520",
+          "normalized": "148520",
+          "final": "148520",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "295.3",
+          "normalized": "295.3",
+          "final": "295.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 63,
+        "城市名": {
+          "raw": "岳阳",
+          "normalized": "岳阳",
+          "final": "岳阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5425.30",
+          "normalized": "5425.30",
+          "final": "5425.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "502.4",
+          "normalized": "502.4",
+          "final": "502.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "108000",
+          "normalized": "108000",
+          "final": "108000",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "255.2",
+          "normalized": "255.2",
+          "final": "255.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 64,
+        "城市名": {
+          "raw": "聊城",
+          "normalized": "聊城",
+          "final": "聊城",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5332.40",
+          "normalized": "5332.40",
+          "final": "5332.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "592.3",
+          "normalized": "592.3",
+          "final": "592.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "90030",
+          "normalized": "90030",
+          "final": "90030",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "235.2",
+          "normalized": "235.2",
+          "final": "235.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 65,
+        "城市名": {
+          "raw": "德阳",
+          "normalized": "德阳",
+          "final": "德阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5225.30",
+          "normalized": "5225.30",
+          "final": "5225.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "352.4",
+          "normalized": "352.4",
+          "final": "352.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "148270",
+          "normalized": "148270",
+          "final": "148270",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "235.3",
+          "normalized": "235.3",
+          "final": "235.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 66,
+        "城市名": {
+          "raw": "茂名",
+          "normalized": "茂名",
+          "final": "茂名",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5132.50",
+          "normalized": "5132.50",
+          "final": "5132.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "625.3",
+          "normalized": "625.3",
+          "final": "625.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "82080",
+          "normalized": "82080",
+          "final": "82080",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "215.2",
+          "normalized": "215.2",
+          "final": "215.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 67,
+        "城市名": {
+          "raw": "连云港",
+          "normalized": "连云港",
+          "final": "连云港",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "5032.40",
+          "normalized": "5032.40",
+          "final": "5032.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "462.3",
+          "normalized": "462.3",
+          "final": "462.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "108850",
+          "normalized": "108850",
+          "final": "108850",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "235.2",
+          "normalized": "235.2",
+          "final": "235.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 68,
+        "城市名": {
+          "raw": "汕头",
+          "normalized": "汕头",
+          "final": "汕头",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4925.30",
+          "normalized": "4925.30",
+          "final": "4925.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "552.4",
+          "normalized": "552.4",
+          "final": "552.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "89160",
+          "normalized": "89160",
+          "final": "89160",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "215.2",
+          "normalized": "215.2",
+          "final": "215.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 69,
+        "城市名": {
+          "raw": "邢台",
+          "normalized": "邢台",
+          "final": "邢台",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4832.50",
+          "normalized": "4832.50",
+          "final": "4832.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "712.3",
+          "normalized": "712.3",
+          "final": "712.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "67840",
+          "normalized": "67840",
+          "final": "67840",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "195.2",
+          "normalized": "195.2",
+          "final": "195.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 70,
+        "城市名": {
+          "raw": "衡阳",
+          "normalized": "衡阳",
+          "final": "衡阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4725.40",
+          "normalized": "4725.40",
+          "final": "4725.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "662.3",
+          "normalized": "662.3",
+          "final": "662.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "71350",
+          "normalized": "71350",
+          "final": "71350",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "205.2",
+          "normalized": "205.2",
+          "final": "205.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 71,
+        "城市名": {
+          "raw": "曲靖",
+          "normalized": "曲靖",
+          "final": "曲靖",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4632.50",
+          "normalized": "4632.50",
+          "final": "4632.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "582.4",
+          "normalized": "582.4",
+          "final": "582.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "79540",
+          "normalized": "79540",
+          "final": "79540",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "195.2",
+          "normalized": "195.2",
+          "final": "195.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 72,
+        "城市名": {
+          "raw": "荆州",
+          "normalized": "荆州",
+          "final": "荆州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4532.40",
+          "normalized": "4532.40",
+          "final": "4532.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "522.3",
+          "normalized": "522.3",
+          "final": "522.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "86780",
+          "normalized": "86780",
+          "final": "86780",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "185.2",
+          "normalized": "185.2",
+          "final": "185.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 73,
+        "城市名": {
+          "raw": "肇庆",
+          "normalized": "肇庆",
+          "final": "肇庆",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4425.30",
+          "normalized": "4425.30",
+          "final": "4425.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "412.4",
+          "normalized": "412.4",
+          "final": "412.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "107300",
+          "normalized": "107300",
+          "final": "107300",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "195.2",
+          "normalized": "195.2",
+          "final": "195.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 74,
+        "城市名": {
+          "raw": "信阳",
+          "normalized": "信阳",
+          "final": "信阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4332.50",
+          "normalized": "4332.50",
+          "final": "4332.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "622.3",
+          "normalized": "622.3",
+          "final": "622.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "69620",
+          "normalized": "69620",
+          "final": "69620",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "175.2",
+          "normalized": "175.2",
+          "final": "175.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 75,
+        "城市名": {
+          "raw": "商丘",
+          "normalized": "商丘",
+          "final": "商丘",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4225.40",
+          "normalized": "4225.40",
+          "final": "4225.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "772.3",
+          "normalized": "772.3",
+          "final": "772.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "54710",
+          "normalized": "54710",
+          "final": "54710",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "165.2",
+          "normalized": "165.2",
+          "final": "165.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 76,
+        "城市名": {
+          "raw": "驻马店",
+          "normalized": "驻马店",
+          "final": "驻马店",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4132.50",
+          "normalized": "4132.50",
+          "final": "4132.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "702.3",
+          "normalized": "702.3",
+          "final": "702.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "58840",
+          "normalized": "58840",
+          "final": "58840",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "155.2",
+          "normalized": "155.2",
+          "final": "155.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 77,
+        "城市名": {
+          "raw": "桂林",
+          "normalized": "桂林",
+          "final": "桂林",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "4025.30",
+          "normalized": "4025.30",
+          "final": "4025.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "492.4",
+          "normalized": "492.4",
+          "final": "492.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "81750",
+          "normalized": "81750",
+          "final": "81750",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "165.2",
+          "normalized": "165.2",
+          "final": "165.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 78,
+        "城市名": {
+          "raw": "安顺",
+          "normalized": "安顺",
+          "final": "安顺",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3932.40",
+          "normalized": "3932.40",
+          "final": "3932.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "252.3",
+          "normalized": "252.3",
+          "final": "252.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "155860",
+          "normalized": "155860",
+          "final": "155860",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "155.2",
+          "normalized": "155.2",
+          "final": "155.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 79,
+        "城市名": {
+          "raw": "上饶",
+          "normalized": "上饶",
+          "final": "上饶",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3852.50",
+          "normalized": "3852.50",
+          "final": "3852.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "652.3",
+          "normalized": "652.3",
+          "final": "652.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "59060",
+          "normalized": "59060",
+          "final": "59060",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "175.2",
+          "normalized": "175.2",
+          "final": "175.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 80,
+        "城市名": {
+          "raw": "安庆",
+          "normalized": "安庆",
+          "final": "安庆",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3756.20",
+          "normalized": "3756.20",
+          "final": "3756.20",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "415.2",
+          "normalized": "415.2",
+          "final": "415.2",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "90470",
+          "normalized": "90470",
+          "final": "90470",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "165.3",
+          "normalized": "165.3",
+          "final": "165.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 81,
+        "城市名": {
+          "raw": "莆田",
+          "normalized": "莆田",
+          "final": "莆田",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3752.30",
+          "normalized": "3752.30",
+          "final": "3752.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "320.5",
+          "normalized": "320.5",
+          "final": "320.5",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "117080",
+          "normalized": "117080",
+          "final": "117080",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "185.6",
+          "normalized": "185.6",
+          "final": "185.6",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 82,
+        "城市名": {
+          "raw": "菏泽",
+          "normalized": "菏泽",
+          "final": "菏泽",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3725.40",
+          "normalized": "3725.40",
+          "final": "3725.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "875.3",
+          "normalized": "875.3",
+          "final": "875.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "42560",
+          "normalized": "42560",
+          "final": "42560",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "145.2",
+          "normalized": "145.2",
+          "final": "145.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 83,
+        "城市名": {
+          "raw": "郴州",
+          "normalized": "郴州",
+          "final": "郴州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3702.50",
+          "normalized": "3702.50",
+          "final": "3702.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "472.3",
+          "normalized": "472.3",
+          "final": "472.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "78390",
+          "normalized": "78390",
+          "final": "78390",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "145.2",
+          "normalized": "145.2",
+          "final": "145.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 84,
+        "城市名": {
+          "raw": "宁德",
+          "normalized": "宁德",
+          "final": "宁德",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3685.40",
+          "normalized": "3685.40",
+          "final": "3685.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "312.4",
+          "normalized": "312.4",
+          "final": "312.4",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "117970",
+          "normalized": "117970",
+          "final": "117970",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "165.3",
+          "normalized": "165.3",
+          "final": "165.3",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 85,
+        "城市名": {
+          "raw": "咸阳",
+          "normalized": "咸阳",
+          "final": "咸阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3625.40",
+          "normalized": "3625.40",
+          "final": "3625.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "422.3",
+          "normalized": "422.3",
+          "final": "422.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "85850",
+          "normalized": "85850",
+          "final": "85850",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "145.2",
+          "normalized": "145.2",
+          "final": "145.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 86,
+        "城市名": {
+          "raw": "宜春",
+          "normalized": "宜春",
+          "final": "宜春",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3585.30",
+          "normalized": "3585.30",
+          "final": "3585.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "502.3",
+          "normalized": "502.3",
+          "final": "502.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "71380",
+          "normalized": "71380",
+          "final": "71380",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "145.2",
+          "normalized": "145.2",
+          "final": "145.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 87,
+        "城市名": {
+          "raw": "德州",
+          "normalized": "德州",
+          "final": "德州",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3562.40",
+          "normalized": "3562.40",
+          "final": "3562.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "562.3",
+          "normalized": "562.3",
+          "final": "562.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "63350",
+          "normalized": "63350",
+          "final": "63350",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "135.2",
+          "normalized": "135.2",
+          "final": "135.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 88,
+        "城市名": {
+          "raw": "南平",
+          "normalized": "南平",
+          "final": "南平",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3542.50",
+          "normalized": "3542.50",
+          "final": "3542.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "272.3",
+          "normalized": "272.3",
+          "final": "272.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "130090",
+          "normalized": "130090",
+          "final": "130090",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "135.2",
+          "normalized": "135.2",
+          "final": "135.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 89,
+        "城市名": {
+          "raw": "清远",
+          "normalized": "清远",
+          "final": "清远",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3525.30",
+          "normalized": "3525.30",
+          "final": "3525.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "402.3",
+          "normalized": "402.3",
+          "final": "402.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "87630",
+          "normalized": "87630",
+          "final": "87630",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "135.2",
+          "normalized": "135.2",
+          "final": "135.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 90,
+        "城市名": {
+          "raw": "益阳",
+          "normalized": "益阳",
+          "final": "益阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3502.40",
+          "normalized": "3502.40",
+          "final": "3502.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "382.3",
+          "normalized": "382.3",
+          "final": "382.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "91610",
+          "normalized": "91610",
+          "final": "91610",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "125.2",
+          "normalized": "125.2",
+          "final": "125.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 91,
+        "城市名": {
+          "raw": "黄冈",
+          "normalized": "黄冈",
+          "final": "黄冈",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3485.30",
+          "normalized": "3485.30",
+          "final": "3485.30",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "582.3",
+          "normalized": "582.3",
+          "final": "582.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "59850",
+          "normalized": "59850",
+          "final": "59850",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "125.2",
+          "normalized": "125.2",
+          "final": "125.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 92,
+        "城市名": {
+          "raw": "荆门",
+          "normalized": "荆门",
+          "final": "荆门",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3462.40",
+          "normalized": "3462.40",
+          "final": "3462.40",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "262.3",
+          "normalized": "262.3",
+          "final": "262.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "132000",
+          "normalized": "132000",
+          "final": "132000",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "125.2",
+          "normalized": "125.2",
+          "final": "125.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 93,
+        "城市名": {
+          "raw": "邵阳",
+          "normalized": "邵阳",
+          "final": "邵阳",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3432.50",
+          "normalized": "3432.50",
+          "final": "3432.50",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "652.3",
+          "normalized": "652.3",
+          "final": "652.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "52620",
+          "normalized": "52620",
+          "final": "52620",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "115.2",
+          "normalized": "115.2",
+          "final": "115.2",
+          "status": "ok"
+        }
+      },
+      {
+        "_row_index": 94,
+        "城市名": {
+          "raw": "怀化",
+          "normalized": "怀化",
+          "final": "怀化",
+          "status": "ok"
+        },
+        "GDP总量（亿元）": {
+          "raw": "3425.60",
+          "normalized": "3425.60",
+          "final": "3425.60",
+          "status": "ok"
+        },
+        "常住人口（万）": {
+          "raw": "462.3",
+          "normalized": "462.3",
+          "final": "462.3",
+          "status": "ok"
+        },
+        "人均GDP（元）": {
+          "raw": "74100",
+          "normalized": "74100",
+          "final": "74100",
+          "status": "ok"
+        },
+        "一般公共预算收入（亿元）": {
+          "raw": "105.3",
+          "normalized": "105.3",
+          "final": "105.3",
+          "status": "ok"
+        }
+      }
+    ]
+  },
+  "retrieval": {
+    "rag_json_provided": false,
+    "rag_json_path": "",
+    "chunks_count": 0,
+    "chunks_preview": [],
+    "used_structured_rag_result": false,
+    "internal_route_used": "city_economy"
+  },
+  "field_evidence": {}
+}
